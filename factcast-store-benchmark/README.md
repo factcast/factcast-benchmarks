@@ -2,6 +2,9 @@
 
 Benchmarks for the PostgreSQL based `factcast-store` implementation.
 
+The [catchup prefetch benchmark](catchup-prefetch/README.md) compares synchronous and
+asynchronous JDBC fetching against a local FactCast checkout. Run it manually with Python.
+
 The [concurrent publication benchmark](concurrent-publish/README.md) compares
 `FactStore.publish` throughput between releases and generates tables and bar charts.
 Its README covers requirements, setup, execution, and results.
